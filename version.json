@@ -1,0 +1,8 @@
+{
+  "version": "5.0.0",
+  "released": "2026-12-04",
+  "notes": "KTNG Panel 5.0.0.\n\nCloudflare Worker proxy panel with the KTNG dashboard, setup flow and account page. Includes the ECH resolver, host risk chips, config audit card and one-click update checks.",
+  "worker_url": "https://raw.githubusercontent.com/A2Nzr21/KTNG-Panel/main/worker.js",
+  "protected": true,
+  "worker_sha256": "558239bac0668c1a96ded60a352add5416c837349525736768033def0856d718"
+}

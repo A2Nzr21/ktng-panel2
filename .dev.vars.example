@@ -1,0 +1,17 @@
+# KTNG first-run setup.
+#
+# Cloudflare reads this file during a "Deploy to Cloudflare" and asks you for each
+# value below, then stores what you type as an encrypted Worker secret.
+#
+# IMPORTANT: this build does NOT lock first-run setup behind a claim token. A freshly
+# deployed panel has no admin password yet, and /install is a public page, so whoever
+# opens it first is the one who sets the password.
+#
+# To stay safe: open /install and set your admin password IMMEDIATELY after the deploy
+# finishes, before sharing the address with anyone. The workers.dev address is random,
+# and you can always reset the password from D1/KV under
+# Workers & Pages > your worker > Settings.
+#
+# KTNG_CLAIM_TOKEN is reserved for a future build that will enforce a first-run claim
+# gate. This build does not read it, so setting it has no effect yet.
+KTNG_CLAIM_TOKEN=
